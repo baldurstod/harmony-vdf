@@ -58,7 +58,6 @@ export function parseVdf(source: string) {
 					}
 				}
 				break;
-				break;
 			case TOKEN_END:
 				break TokenLoop;
 		}
